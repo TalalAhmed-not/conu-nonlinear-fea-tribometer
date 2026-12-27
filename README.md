@@ -75,21 +75,21 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/CONU%20M12%20contact%20tool%20Pressure.png" alt="M12 Contact Pressure" /><br/>
+      <img src="assets/CONU-X0M12-X0contact-X0tool-X0Pressure.png" alt="M12 Contact Pressure" /><br/>
       <sub><b>M12 Contact Pressure</b> across the conical bearing interface.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/CONU%20M12%20contact%20tool%20frictional%20Stress.png" alt="M12 Frictional Stress" /><br/>
+      <img src="assets/CONU-X0M12-X0contact-X0tool-X0frictional-X0Stress.png" alt="M12 Frictional Stress" /><br/>
       <sub><b>M12 Frictional Stress</b> distribution under axial preload.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/CONU%20M12%20conu%20radial%20deformt.png" alt="M12 Radial Deformation" /><br/>
+      <img src="assets/CONU-X0M12-X0conu-X0radial-X0deformt.png" alt="M12 Radial Deformation" /><br/>
       <sub><b>M12 Radial Deformation</b> confirming conical locking kinematics.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/CONU%20M12%20VM%20CONU%20nut.png" alt="M12 CONU Nut Stress" /><br/>
+      <img src="assets/CONU-X0M12-X0VM-X0CONU-X0nut.png" alt="M12 CONU Nut Stress" /><br/>
       <sub><b>M12 CONU Nut</b> Equivalent (von Mises) stress contour.</sub>
     </td>
   </tr>
